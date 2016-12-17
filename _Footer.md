@@ -1,0 +1,1 @@
+Content throughout this repository is intended for open use and sharing and is licensed as CC-BY 4.0 @jennihayman
